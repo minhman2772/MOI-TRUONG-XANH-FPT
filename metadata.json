@@ -1,0 +1,8 @@
+{
+  "name": "Remix EcoEdu - Trường TH, THCS \u0026 THPT FPT Hậu Giang",
+  "description": "Ứng dụng trò chơi tương tác giáo dục môi trường xanh cho học sinh Trường TH, THCS \u0026 THPT FPT Hậu Giang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
